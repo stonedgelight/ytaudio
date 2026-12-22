@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Registos, relatórios e histórico de execução
+_registo_ultimo.txt
+relatorio-*.txt
+.ytaudio-historico.txt
+_textos.jsonl
+
+# Cópias de versões anteriores
+_versao-*/
+
+# Media descarregada ou convertida
+*.mp3
+*.m4a
+*.opus
+*.flac
+*.wav
+*.mp4
+*.mkv
+*.webm
+*.srt
+*.vtt
